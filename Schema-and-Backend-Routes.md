@@ -66,3 +66,36 @@
 `DELETE /api/photos/:user_id/:photo_id`
 
 * Deletes the users photo
+
+### Likes
+
+`GET /api/likes/:photo_id`
+
+* Gets all of the likes of a photo
+
+`DELETE /api/photos/:photo_id/:user_id`
+
+* Deletes a like on a photo by the user
+
+`POST /api/likes/:photo_id/:user_id`
+
+* Like a photo by a user
+
+### Comments
+
+`GET /api/comments/:photo_id`
+
+* Gets all of the comments of a photo
+
+`PUT /api/comments/:photo_id/:user_id`
+
+* Updates a users comment on a photo
+
+`DELETE /api/comments/:photo_id/:user_id`
+
+* Deletes a users comment on a photo 
+
+`POST /api/comments/:photo_id/:user_id`
+
+* Posts a new comment onto a photo
+
