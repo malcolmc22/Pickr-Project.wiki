@@ -1,6 +1,6 @@
 # Schema and Backend Routes 
 ## Database Schema 
-![Pickr diagram (1)](https://github.com/malcolmc22/Pickr-Project/assets/138073963/0efd028c-72db-4d29-85cf-03189a05c44d)
+![image](https://github.com/malcolmc22/Pickr-Project/assets/138073963/32251f86-fc56-42fe-9159-fcc2d52edc99)
 
 ## Backend Routes  
 ### Users
